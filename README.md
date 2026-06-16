@@ -22,4 +22,4 @@ To provision a local project with these capabilities, execute the deployment scr
 
 ### GitHub Deployment
 ```bash
-npx skills add tu-usuario/nombre-de-tu-repo
+npx skills add Meza-dev/blackbox-doc-bughunter
